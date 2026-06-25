@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Audit"
+  short_description: "Audit benchmark tasks with ABA rubrics"
+  default_prompt: "Use $task-audit to audit this task package for prompt, environment, and evaluation defects."
